@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://i.pinimg.com/1200x/af/91/1b/af911b8119ee0cc0d44c031be361a802.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.card{
+    height:200px;
+    width: 350px;
+    background: #e4dfdf31;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgb(122, 129, 6);
+    padding: 20px 10px;
+}
+#external{
+    height: 20px;
+    width: 100%;
+    border-radius: 15px;
+    background-color: rgba(246, 242, 242, 0.406);
+    
+}
+#internal{
+    height: 100%;
+    width: 0%;
+    border-radius: 15px;
+    background-color: green;
+}
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 0 10px;
+}
+
+.bottom h2{
+  font-size: 60px;
+  font-family: monospace;
+}
+
+.bottom button{
+  padding: 10px 15px;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  font-size: 18px;
+
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+}
+
+.bottom button:active{
+  scale: 0.95;
+}
+.card p{
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.card p span{
+  font-weight: 600;
+  color: rgb(225, 65, 65);
+}
